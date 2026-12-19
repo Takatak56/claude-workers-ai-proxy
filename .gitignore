@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+worker-configuration.d.ts
+dist/
+.tmp-check/
+qualify-results/
+test/fixtures/local/
+redteam-results/

@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+worker-configuration.d.ts
+dist/
+.tmp-check/
+.claude/
+.superpowers/
